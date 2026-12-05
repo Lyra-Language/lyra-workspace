@@ -127,9 +127,10 @@ says *skipped* or *failed*, the reason is in that line (usually tree-sitter not 
 (Vega no longer does): skipped without SDL3 or the network for its download, harmlessly. It
 also names
 **`lib/liblyra-accesskit.a`**, which on Linux is always *a stub* (AccessKit's bridge is macOS's
-for now): the `ui` framework links it, and nothing hears the window. So does
-**`lib/liblyra-gpu.a`** (`ui.gpu`'s renderer, Metal's so far): on Linux a stub, and a `ui` program
-draws with SDL's 2D renderer. **`lib/liblyra-audio.a`** (MP3, Ogg Vorbis, FLAC and WAV decoded,
+for now): the `ui` framework links it, and nothing hears the window. And
+**`lib/liblyra-gpu.a`** is `ui.gpu`'s renderer, on Vulkan here (`mesa-vulkan-drivers` above,
+or your GPU's own driver): a `ui` program on a machine with no Vulkan driver draws with SDL's
+2D renderer instead. **`lib/liblyra-audio.a`** (MP3, Ogg Vorbis, FLAC and WAV decoded,
 for `std.game.track` and Vega's tracks) is built from decoders vendored in `bindings/audio/`:
 nothing to install.
 
