@@ -32,7 +32,8 @@ sudo apt update
 ```bash
 sudo apt install -y git build-essential clang lld llvm pkgconf zlib1g-dev golang-go nodejs npm \
   libsdl3-dev libsdl3-image-dev libtree-sitter-dev cmake ninja-build curl mesa-vulkan-drivers \
-  libharfbuzz-dev libfreetype-dev fonts-dejavu-core zsh fonts-noto-cjk libturbojpeg0-dev
+  libharfbuzz-dev libfreetype-dev fonts-dejavu-core zsh fonts-noto-cjk libturbojpeg0-dev \
+  libwebp-dev
 ```
 
 | Package | For |
@@ -43,6 +44,7 @@ sudo apt install -y git build-essential clang lld llvm pkgconf zlib1g-dev golang
 | `nodejs`, `npm` | the grammar (and the website, which needs Node 22.12+) |
 | `libsdl3-dev`, `libsdl3-image-dev` | Vega's and Sheliak's windows, sound and input; Termina's background images; the SDL3 bindings' tests |
 | `libturbojpeg0-dev` | JPEG textures in lyra's glTF viewers (`bindings.jpeg`; 2.1 here, whose TurboJPEG 2 API it calls) |
+| `libwebp-dev` | WebP textures in the gpu3d glTF viewer (`bindings.webp`, glTF's `EXT_texture_webp`) |
 | `libharfbuzz-dev`, `libfreetype-dev`, `fonts-dejavu-core` | `ui/`'s text — shaping, the glyph atlas, and the font `ui.text` finds first on Linux (DejaVu Sans) — which Vega and Termina are drawn with: neither links without the first two (`unable to find library -lfreetype`), and Vega's `build.sh` installs any of the three it finds missing; `ui`'s tests skip without them |
 | `libtree-sitter-dev`, `pkgconf` | `lyrafmt`, which the language server formats with (needs 0.25+) |
 | `cmake`, `ninja-build`, `curl`, `zlib1g-dev` | the Genesis toolchain, and the ImGui download |
