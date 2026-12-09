@@ -1,6 +1,6 @@
 # Lyra — Project Context
 
-Lyra is a programming language under active development. This workspace holds eight sub-projects: grammar, compiler, two editor extensions, the public website, Vega (a game studio written in Lyra, retro consoles first), Sheliak (its console emulator), and Termina (a Warp-style terminal).
+Lyra is a programming language under active development. This workspace holds nine sub-projects: grammar, compiler, two editor extensions, the public website, Vega (a game studio written in Lyra, retro consoles first), Sheliak (its console emulator), Termina (a Warp-style terminal), and Squad (a 3D tactics game).
 
 ## Working Agreements
 
@@ -22,6 +22,7 @@ Lyra is a programming language under active development. This workspace holds ei
 | `vega/` | Lyra | Game studio on lyra's `ui`: retro consoles, and modern platforms through `std.game` (SDL3) — **private, proprietary** |
 | `sheliak/` | Lyra | Genesis emulator for Vega — MIT; its repo is private until published |
 | `termina/` | Lyra | Terminal emulator after Warp (blocks, an editor for the command line) — MIT; its repo is private until published |
+| `squad/` | Lyra | 3D squad game — hex-grid tactics on `bindings.gpu3d` first (`vega/todo.md` § Squad tactics) — **private, proprietary** |
 
 The Go module (`github.com/Lyra-Language/lyra`) depends on the grammar via a `replace` directive to `../tree-sitter-lyra`. Each sub-project has its own `CLAUDE.md`.
 

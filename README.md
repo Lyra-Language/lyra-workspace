@@ -14,6 +14,7 @@ This repo tracks only workspace files — this README, `LINUX.md`, `CLAUDE.md`, 
 | `vega/` | Lyra | Game studio, retro consoles first (private repo; `setup.sh` reports it as failed without access) |
 | `sheliak/` | Lyra | Console emulator for Vega, MIT (private repo until published) |
 | `termina/` | Lyra | Terminal emulator after Warp, MIT (private repo until published) |
+| `squad/` | Lyra | 3D squad tactics game (private repo) |
 
 ## Quick start
 
